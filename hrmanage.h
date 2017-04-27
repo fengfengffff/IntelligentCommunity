@@ -5,7 +5,7 @@
 #include <QSqlTableModel>
 #include <QSqlRecord>
 #include "workerinfo.h"
-
+//
 namespace Ui {
 class HrManage;
 }
