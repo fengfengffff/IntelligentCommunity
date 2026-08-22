@@ -1,0 +1,9 @@
+build-*/
+build/
+*.exe
+*.o
+*.db
+IntelligentCommunity.db
+*.user
+.qtcreator/
+*.autosave

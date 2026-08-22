@@ -4,7 +4,8 @@
 #
 #-------------------------------------------------
 
-QT       += core gui sql
+QT       += core gui
+QT       += sql
 
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 
@@ -15,24 +16,57 @@ TEMPLATE = app
 SOURCES += main.cpp\
         logindialog.cpp \
     managermanage.cpp \
-    workmanage.cpp \
-    onnermanage.cpp \
-    hrmanage.cpp \
-    systemparameter.cpp \
-    workerinfo.cpp
+    workermanage.cpp \
+    ownermanage.cpp \
+    workerinfo.cpp \
+    ownerinfo.cpp \
+    houseinfo.cpp \
+    carstationinfo.cpp \
+    issueinfo.cpp \
+    workerfree.cpp \
+    setowner.cpp \
+    pricemanage.cpp \
+    paymanage.cpp \
+    applycarstation.cpp \
+    ownerpayself.cpp \
+    issueassessment.cpp \
+    initsystem.cpp
 
 HEADERS  += logindialog.h \
     managermanage.h \
-    workmanage.h \
-    onnermanage.h \
-    hrmanage.h \
-    systemparameter.h \
-    workerinfo.h
+    workermanage.h \
+    ownermanage.h \
+    workerinfo.h \
+    ownerinfo.h \
+    houseinfo.h \
+    carstationinfo.h \
+    issueinfo.h \
+    workerfree.h \
+    setowner.h \
+    pricemanage.h \
+    paymanage.h \
+    applycarstation.h \
+    ownerpayself.h \
+    issueassessment.h \
+    initsystem.h
 
 FORMS    += logindialog.ui \
     managermanage.ui \
-    workmanage.ui \
-    onnermanage.ui \
-    hrmanage.ui \
-    systemparameter.ui \
-    workerinfo.ui
+    workermanage.ui \
+    ownermanage.ui \
+    workerinfo.ui \
+    ownerinfo.ui \
+    houseinfo.ui \
+    carstationinfo.ui \
+    issueinfo.ui \
+    workerfree.ui \
+    setowner.ui \
+    pricemanage.ui \
+    paymanage.ui \
+    applycarstation.ui \
+    ownerpayself.ui \
+    issueassessment.ui \
+    initsystem.ui
+
+RESOURCES += \
+    icrc.qrc

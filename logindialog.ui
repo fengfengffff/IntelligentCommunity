@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>400</width>
-    <height>300</height>
+    <width>499</width>
+    <height>427</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -19,14 +19,14 @@
      <x>24</x>
      <y>29</y>
      <width>364</width>
-     <height>37</height>
+     <height>42</height>
     </rect>
    </property>
    <layout class="QHBoxLayout" name="horizontalLayout">
     <item>
      <spacer name="horizontalSpacer_1">
       <property name="orientation">
-       <enum>Qt::Horizontal</enum>
+       <enum>Qt::Orientation::Horizontal</enum>
       </property>
       <property name="sizeHint" stdset="0">
        <size>
@@ -49,7 +49,7 @@
     <item>
      <spacer name="horizontalSpacer_2">
       <property name="orientation">
-       <enum>Qt::Horizontal</enum>
+       <enum>Qt::Orientation::Horizontal</enum>
       </property>
       <property name="sizeHint" stdset="0">
        <size>
@@ -67,12 +67,12 @@
      <x>80</x>
      <y>230</y>
      <width>251</width>
-     <height>33</height>
+     <height>40</height>
     </rect>
    </property>
    <layout class="QHBoxLayout" name="horizontalLayout_5">
     <item>
-     <widget class="QPushButton" name="loginbtn">
+     <widget class="QPushButton" name="loginBtn">
       <property name="styleSheet">
        <string notr="true">font: 75 10pt &quot;Segoe Print&quot;;注册
 </string>
@@ -85,7 +85,7 @@
     <item>
      <spacer name="horizontalSpacer_4">
       <property name="orientation">
-       <enum>Qt::Horizontal</enum>
+       <enum>Qt::Orientation::Horizontal</enum>
       </property>
       <property name="sizeHint" stdset="0">
        <size>
@@ -96,7 +96,7 @@
      </spacer>
     </item>
     <item>
-     <widget class="QPushButton" name="exitbtn">
+     <widget class="QPushButton" name="exitBtn">
       <property name="styleSheet">
        <string notr="true">font: 75 10pt &quot;Segoe Print&quot;;</string>
       </property>
@@ -107,13 +107,13 @@
     </item>
    </layout>
   </widget>
-  <widget class="QWidget" name="">
+  <widget class="QWidget" name="layoutWidget">
    <property name="geometry">
     <rect>
      <x>105</x>
      <y>99</y>
      <width>182</width>
-     <height>55</height>
+     <height>67</height>
     </rect>
    </property>
    <layout class="QVBoxLayout" name="verticalLayout">
@@ -130,7 +130,7 @@
        </widget>
       </item>
       <item>
-       <widget class="QLineEdit" name="userline">
+       <widget class="QLineEdit" name="userLine">
         <property name="sizePolicy">
          <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
           <horstretch>0</horstretch>
@@ -154,7 +154,7 @@
        </widget>
       </item>
       <item>
-       <widget class="QLineEdit" name="passwordline">
+       <widget class="QLineEdit" name="passwordLine">
         <property name="sizePolicy">
          <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
           <horstretch>0</horstretch>
@@ -162,7 +162,7 @@
          </sizepolicy>
         </property>
         <property name="echoMode">
-         <enum>QLineEdit::Password</enum>
+         <enum>QLineEdit::EchoMode::Password</enum>
         </property>
        </widget>
       </item>
@@ -170,20 +170,20 @@
     </item>
    </layout>
   </widget>
-  <widget class="QWidget" name="">
+  <widget class="QWidget" name="layoutWidget">
    <property name="geometry">
     <rect>
      <x>70</x>
      <y>180</y>
-     <width>267</width>
-     <height>29</height>
+     <width>271</width>
+     <height>35</height>
     </rect>
    </property>
    <layout class="QHBoxLayout" name="horizontalLayout_4">
     <item>
      <spacer name="horizontalSpacer_8">
       <property name="orientation">
-       <enum>Qt::Horizontal</enum>
+       <enum>Qt::Orientation::Horizontal</enum>
       </property>
       <property name="sizeHint" stdset="0">
        <size>
@@ -194,7 +194,7 @@
      </spacer>
     </item>
     <item>
-     <widget class="QRadioButton" name="ManagerRadio">
+     <widget class="QRadioButton" name="managerRadio">
       <property name="styleSheet">
        <string notr="true">font: 75 10pt &quot;Segoe Print&quot;;学生登录</string>
       </property>
@@ -206,7 +206,7 @@
     <item>
      <spacer name="horizontalSpacer_3">
       <property name="orientation">
-       <enum>Qt::Horizontal</enum>
+       <enum>Qt::Orientation::Horizontal</enum>
       </property>
       <property name="sizeHint" stdset="0">
        <size>
@@ -217,7 +217,7 @@
      </spacer>
     </item>
     <item>
-     <widget class="QRadioButton" name="WorkerRadio">
+     <widget class="QRadioButton" name="workerRadio">
       <property name="styleSheet">
        <string notr="true">font: 75 10pt &quot;Segoe Print&quot;;教师登录</string>
       </property>
@@ -229,7 +229,7 @@
     <item>
      <spacer name="horizontalSpacer_9">
       <property name="orientation">
-       <enum>Qt::Horizontal</enum>
+       <enum>Qt::Orientation::Horizontal</enum>
       </property>
       <property name="sizeHint" stdset="0">
        <size>
@@ -240,7 +240,7 @@
      </spacer>
     </item>
     <item>
-     <widget class="QRadioButton" name="OwnerRadio">
+     <widget class="QRadioButton" name="ownerRadio">
       <property name="styleSheet">
        <string notr="true">font: 75 10pt &quot;Segoe Print&quot;;教师登录</string>
       </property>
